@@ -1,7 +1,4 @@
 Welcome to the Matriz-mediacion-conflictos-globales. wiki!
-Aquí tienes una propuesta de estructura para las páginas wiki de tu repositorio académico sobre la matriz de mediación y resolución de conflictos globales. Puedes crearlas desde la pestaña **Wiki** en tu repositorio de GitHub, usando estos contenidos como punto de partida.
-
----
 
 ````markdown name=Home.md
 # Matriz de Mediación y Resolución de Conflictos Globales
